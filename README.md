@@ -84,6 +84,10 @@ authly/
 |:---:|:---:|:---:|
 | <img src="assets/ios-login.png" width="250" /> | <img src="assets/ios-signup.png" width="250" /> | <img src="assets/ios-home.png" width="250" /> |
 
+## Demo
+
+[Watch the demo video](https://drive.google.com/file/d/1WbeqzO2jZZtvZoqRS5VWoYuinUHsurcl/view?usp=drive_link)
+
 ## Usage
 
 1. Open the app to see the **Login** screen
