@@ -70,6 +70,20 @@ authly/
    - Press `a` for Android emulator
    - Scan the QR code with Expo Go on a physical device
 
+## Screenshots
+
+### Android
+
+| Login | Signup | Home |
+|:---:|:---:|:---:|
+| <img src="assets/android-login.png" width="250" /> | <img src="assets/android-signup.png" width="250" /> | <img src="assets/android-home.png" width="250" /> |
+
+### iOS
+
+| Login | Signup | Home |
+|:---:|:---:|:---:|
+| <img src="assets/ios-login.png" width="250" /> | <img src="assets/ios-signup.png" width="250" /> | <img src="assets/ios-home.png" width="250" /> |
+
 ## Usage
 
 1. Open the app to see the **Login** screen
